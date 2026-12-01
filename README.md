@@ -1,4 +1,8 @@
 <div align="center">
+  <img src="1.png" alt="CONTINENTAL VPN" width="100%">
+</div>
+
+<div align="center">
 
 # 🎩 C O N T I N E N T A L
 
